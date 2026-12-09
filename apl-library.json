@@ -1,20 +1,20 @@
 {
-  "name": "aiogram_webhook",
-  "package": "aiogram-webhook",
-  "version": "1.0.0",
-  "title": "مكتبة aiogram_webhook — مكتبة aiogram_webhook للغة APL للغة APL",
-  "description": "مكتبة aiogram_webhook للغة APL. كلمات عربية للغة APL تلف حزمة aiogram_webhook.",
-  "entry": "aiogram_webhook_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aiogram-webhook"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aiogram_webhook"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aiogram_webhook"
+ "name": "aiogram_webhook",
+ "package": "aiogram-webhook",
+ "version": "1.0.0",
+ "title": "مكتبة aiogram_webhook للغة APL",
+ "description": "مكتبة aiogram_webhook للغة APL. كلمات عربية للغة APL تلف حزمة aiogram_webhook.",
+ "entry": "aiogram_webhook_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aiogram-webhook"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aiogram_webhook"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aiogram_webhook"
 }
